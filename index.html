@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Admin Dashboard</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+            background: #f1f5f9;
+        }
+
+        .sidebar {
+            width: 220px;
+            height: 100vh;
+            background: #172554;
+            color: white;
+            position: fixed;
+            padding: 20px;
+        }
+
+        .sidebar h2 {
+            margin-bottom: 40px;
+        }
+
+        .sidebar p {
+            padding: 15px;
+            cursor: pointer;
+        }
+
+        .sidebar p:hover {
+            background: #2563eb;
+        }
+
+        .main {
+            margin-left: 270px;
+            padding: 30px;
+        }
+
+        .cards {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            width: 180px;
+            border-radius: 12px;
+            box-shadow: 0 3px 10px #ddd;
+        }
+
+        .card h2 {
+            color: #2563eb;
+        }
+
+        table {
+            background: white;
+            width: 100%;
+            margin-top: 30px;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            padding: 15px;
+            border-bottom: 1px solid #ddd;
+            text-align: left;
+        }
+
+        th {
+            background: #dbeafe;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="sidebar">
+    <h2>My Dashboard</h2>
+    <p>🏠 Home</p>
+    <p>👥 Users</p>
+    <p>📊 Analytics</p>
+    <p>📦 Products</p>
+    <p>⚙️ Settings</p>
+</div>
+
+<div class="main">
+
+    <h1>Dashboard Overview</h1>
+    <p>Welcome, Mohammed Farveez!</p>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Total Users</h3>
+            <h2>1,250</h2>
+        </div>
+
+        <div class="card">
+            <h3>Total Revenue</h3>
+            <h2>₹45,000</h2>
+        </div>
+
+        <div class="card">
+            <h3>Total Orders</h3>
+            <h2>850</h2>
+        </div>
+
+        <div class="card">
+            <h3>Visitors</h3>
+            <h2>5,200</h2>
+        </div>
+
+    </div>
+
+    <h2>Recent Transactions</h2>
+
+    <table>
+        <tr>
+            <th>Name</th>
+            <th>Product</th>
+            <th>Amount</th>
+            <th>Status</th>
+        </tr>
+
+        <tr>
+            <td>Arun</td>
+            <td>Laptop</td>
+            <td>₹35,000</td>
+            <td>Completed</td>
+        </tr>
+
+        <tr>
+            <td>Rahul</td>
+            <td>Mobile</td>
+            <td>₹15,000</td>
+            <td>Pending</td>
+        </tr>
+
+        <tr>
+            <td>Kumar</td>
+            <td>Headphones</td>
+            <td>₹2,000</td>
+            <td>Completed</td>
+        </tr>
+
+    </table>
+
+</div>
+
+</body>
+</html>
